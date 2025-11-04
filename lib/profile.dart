@@ -57,8 +57,6 @@ class ProfileScreen extends StatelessWidget {
                 ),
               ),
             ),
-            
-           
           ],
         ),
       ),
